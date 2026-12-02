@@ -7,3 +7,4 @@
 
 ## CS329A Self-Improving AI Agents
 - https://www.youtube.com/playlist?list=PLangBM27OtEA
+- https://online.stanford.edu/courses/cs329a-self-improving-ai-agents
